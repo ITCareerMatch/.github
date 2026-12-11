@@ -212,8 +212,8 @@ streamlit run dashboard.py
 |------|------|--------------|-------|
 | <img src="https://raw.githubusercontent.com/ITCareerMatch/.github/main/Chardinal.png" width="50" style="aspect-ratio:1/1; object-fit:cover"> | [Chardinal Martin Butarbutar](https://github.com/chardinal) | Data Science | Data pipeline, EDA, preprocessing |
 | <img src="https://raw.githubusercontent.com/ITCareerMatch/.github/main/Della.jpg" width="50" style="aspect-ratio:1/1; object-fit:cover"> | [Nadhia Della Puspita Sari](https://github.com/NadhiaDella) | Data Science | Data pipeline, EDA, preprocessing |
-| <img src="https://raw.githubusercontent.com/ITCareerMatch/.github/main/Angel.jpg" width="50" style="aspect-ratio:1/1; object-fit:cover"> | [Mutiara Angelita Muhaeni](https://github.com/kaenjie) | Fullstack Dev | Frontend React, UI/UX |
-| <img src="https://raw.githubusercontent.com/ITCareerMatch/.github/main/Asep.jpg" width="50" style="aspect-ratio:1/1; object-fit:cover"> | [Ahmad Sefriadi](https://github.com/sefriadiahmad) | Fullstack Dev | Backend Express, API, integrasi |
+| <img src="https://raw.githubusercontent.com/ITCareerMatch/.github/main/Angel.jpg" width="50" style="aspect-ratio:1/1; object-fit:cover"> | [Mutiara Angelita Muhaeni](https://github.com/kaenjie) | Fullstack Dev | Backend Express, API, integrasi |
+| <img src="https://raw.githubusercontent.com/ITCareerMatch/.github/main/Asep.jpg" width="50" style="aspect-ratio:1/1; object-fit:cover"> | [Ahmad Sefriadi](https://github.com/sefriadiahmad) | Fullstack Dev | Frontend React, UI/UX |
 | <img src="https://raw.githubusercontent.com/ITCareerMatch/.github/main/Abil.webp" width="50" style="aspect-ratio:1/1; object-fit:cover"> | [Muhammad Arifbillah Kamil](https://github.com/ArifbillahKamil) | AI Engineer | SBERT model, FastAPI |
 | <img src="https://raw.githubusercontent.com/ITCareerMatch/.github/main/Ulil.jpeg" width="50" style="aspect-ratio:1/1; object-fit:cover"> | [Ulil Noor Absor](https://github.com/ulillearn) | AI Engineer | Chatbot service, TTS |
 
